@@ -341,6 +341,12 @@
   "sha256": "462f739c52587cd837ca271f722ec3d8cee43af95224171cc721f9dd9cdf99b9",
   "url": "https://www.regione.sicilia.it/system/files/2022-05/inv_2022-05.pdf"
  },
+ "data/raw/regione-sicilia-volumi/2026-11-26_1_2026.11.01_a_tabella_volumi_invasi.pdf": {
+  "first_seen": "2026-11-26",
+  "month": "2026-11",
+  "sha256": "3ce54c85453ddc6b4b2aa54180b4ec46981fae3b1e17949f9c6f3e19fdb582c4",
+  "url": "https://www.regione.sicilia.it/system/files/2026-11/1_2026.11.01_a_tabella_volumi_invasi.pdf"
+ },
  "data/raw/regione-sicilia/2026-10-23_2_2026.05.01_a_tabella_volumi_invasi.pdf": {
   "first_seen": "2026-10-23",
   "month": "2026-05",
